@@ -1,0 +1,17 @@
+NAVIGATION_ITEMS = [
+    {"label": "Dashboard", "icon": "layout-dashboard", "url_name": "dashboard:overview", "key": "overview"},
+    {"label": "Products", "icon": "package", "url_name": "dashboard:product_list", "key": "products"},
+    {"label": "Product Variants", "icon": "layers-3", "url_name": "dashboard:product_variant_list", "key": "product-variants"},
+    {"label": "Categories", "icon": "folders", "url_name": "dashboard:category_list", "key": "categories"},
+    {"label": "Orders", "icon": "shopping-cart", "url_name": "dashboard:order_list", "key": "orders"},
+    {"label": "Order Items", "icon": "receipt", "url_name": "dashboard:order_item_list", "key": "order-items"},
+    {"label": "Customers", "icon": "users", "url_name": "dashboard:customer_list", "key": "customers"},
+    {"label": "Inventory", "icon": "boxes", "url_name": "dashboard:inventory", "key": "inventory"},
+    {"label": "Analytics", "icon": "bar-chart-3", "url_name": "dashboard:analytics", "key": "analytics"},
+    {"label": "Blog Posts", "icon": "newspaper", "url_name": "dashboard:blog_post_list", "key": "blog"},
+    {"label": "Coupons", "icon": "ticket", "url_name": "dashboard:coupon_list", "key": "coupons"},
+    {"label": "Reviews", "icon": "message-square", "url_name": "dashboard:review_list", "key": "reviews"},
+    {"label": "Users", "icon": "shield", "url_name": "dashboard:user_list", "key": "users"},
+    {"label": "Settings", "icon": "settings", "url_name": "dashboard:settings", "key": "settings"},
+    {"label": "Logout", "icon": "log-out", "url_name": "dashboard:logout", "key": "logout"},
+]

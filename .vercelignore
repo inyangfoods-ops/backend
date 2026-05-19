@@ -1,0 +1,15 @@
+.git
+.vercel
+.env
+.env.*
+!.env.example
+venv
+.venv
+db.sqlite3
+media
+staticfiles
+__pycache__
+*.py[cod]
+.pytest_cache
+.mypy_cache
+ettefoods/.env
